@@ -12,7 +12,7 @@ Watch how an existing Revit door schedule is updated
 from 17 to 32 fields and restored to its original
 configuration using Excel.
 
-INSERT VIDEO HERE
+[OM-Revit-Workflow Video .zip](https://github.com/user-attachments/files/36174096/OM-Revit-Workflow.Video.zip)
 
 ## Key Features
 
@@ -52,6 +52,6 @@ applying changes to production models.
 ## Author
 
 **Bheemesh Golla**  
-BIM Modeler | BIM Automation Enthusiast
+ Digital BIM Modeler | BIM Automation Enthusiast
 
 [GitHub Profile](https://github.com/Golla57)
