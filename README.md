@@ -49,6 +49,43 @@ and continuous improvement.
 Please use a test project or backup copy before
 applying changes to production models.
 
+## Frequently Asked Questions
+
+### How to add multiple schedule fields in Revit using Excel?
+
+OM Schedule Excel is an Autodesk Revit add-in designed to automate bulk schedule field management through Microsoft Excel.
+
+Users can export the existing schedule structure,
+select additional eligible parameters in Excel,
+and import the updated schedule structure into Revit.
+
+### Can I remove Revit schedule fields using Excel?
+
+OM Schedule Excel supports removing selected
+fields from a Revit schedule without deleting
+the underlying parameter definitions.
+
+### Can I reorder Revit schedule columns using Excel?
+
+OM Schedule Excel supports changing the order
+of schedule fields through an Excel-driven
+workflow.
+
+### What is the difference between schedule data
+editing and schedule structure editing?
+
+Schedule data editing changes element parameter
+values. Schedule structure editing changes the
+fields displayed in the schedule.
+
+OM Schedule Excel focuses on automating
+schedule structure management through Excel.
+
+### Do I need Dynamo or programming knowledge?
+
+No custom Dynamo script or programming knowledge
+is required to use the add-in.
+
 ## Author
 
 **Bheemesh Golla**  
